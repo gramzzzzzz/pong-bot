@@ -1,0 +1,22 @@
+Inputs:
+    ball.x
+    ball.y
+    ball.x_vel
+    ball.y_vel
+    left.y
+    right.y
+    leftScore
+    rightScore
+
+actions:
+    up(w)
+    down(s)
+
+rewards:
+    win = 10
+    lose = -10
+    leftBounce = 7.5
+    leftDrop = -5
+    rightBounce = -4
+    rightDrop = 6
+    other = 0
